@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 250px;
+            height: 320px;
+            background:#e9;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            font-size: 1.1rem;
+            font-weight: bold;
+            
+        }
+        .box:hover{
+            transform: translate(-8px);
+            box-shadow: 0 12 25px rgba(100,80,50,0.25);
+            background: #f4f0ff;
+        }
+        .box::before{
+            content: "Hovern to Generate";
+            font-size: 1rem;
+            color:#7865b5;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing:2px
+        }
+
+    </style>
+</head>
+<body>
+   <h1>Number Pattern</h1>
+   <div class="container">
+    <div id="Pattern1" class="box">Hover for stars</div>
+    <div id="Pattern1" class="box">Hover for Mirrored Number</div>
+   </div>
+</body>
+</html>
